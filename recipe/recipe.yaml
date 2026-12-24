@@ -80,7 +80,9 @@ tests:
       imports:
         - pdbtools
       pip_check: true
-      python_version: ${{ python_min }}
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: A swiss army knife for PDB files.
